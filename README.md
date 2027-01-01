@@ -22,3 +22,7 @@ A documented record of my hands-on practice in Linux and cybersecurity fundament
 5. Confirmed the login through the `bandit0@bandit:~$` prompt.
 
 *Passwords are intentionally omitted. Readers are encouraged to solve each level independently.*
+
+
+<img width="1920" height="891" alt="level0" src="https://github.com/user-attachments/assets/65d62b30-c566-4c55-ae1d-7bf346d7ee37" />
+
